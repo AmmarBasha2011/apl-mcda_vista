@@ -1,0 +1,20 @@
+{
+  "name": "mcda_vista",
+  "package": "mcda-vista",
+  "version": "1.0.0",
+  "title": "مكتبة mcda_vista للغة APL",
+  "description": "مكتبة mcda_vista للغة APL. كلمات عربية للغة APL تلف حزمة mcda_vista.",
+  "entry": "mcda_vista_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcda-vista"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcda_vista"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcda_vista"
+}
